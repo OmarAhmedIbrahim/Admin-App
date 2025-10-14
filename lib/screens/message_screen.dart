@@ -1,3 +1,5 @@
+import 'package:admin_app/constants/spacers.dart';
+import 'package:admin_app/constants/text_styles.dart';
 import 'package:admin_app/software/message.dart';
 import 'package:admin_app/widgets/quote_details.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -61,22 +63,15 @@ class Messagescreen extends StatelessWidget {
                 SizedBox(height: 20),
                 Text(
                   "No Quote Requests",
-                  style: TextStyle(
-                    fontSize: 24,
-                    fontWeight: FontWeight.bold,
-                    color: Colors.grey[600],
-                  ),
+                  style: TextStyles.largeText(color: Colors.grey[600],),
                 ),
-                SizedBox(height: 12),
+                Spacers.heightSmallSpace(),
                 Text(
                   "When customers submit quote requests,\nthey will appear here.",
                   textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 16,
-                    color: Colors.grey[500],
-                  ),
+                  style: TextStyles.mediumText(color: Colors.grey[600],),
                 ),
-                SizedBox(height: 30),
+                Spacers.heightMediumSpace(),
                 ElevatedButton.icon(
                   onPressed: () {
                     // Refresh the page
